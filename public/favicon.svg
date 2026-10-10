@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Bicycle wheel">
-  <circle cx="16" cy="16" r="16" fill="#fffff7"/>
-  <circle cx="16" cy="16" r="15" fill="#3a3a3a"/>
-  <circle cx="16" cy="16" r="12.35" fill="#fffff7"/>
-  <circle cx="16" cy="16" r="12.35" fill="none" stroke="#b4b4b4" stroke-width="1.55"/>
+  <circle cx="16" cy="16" r="13.7" fill="none" stroke="#3a3a3a" stroke-width="2.6"/>
+  <circle cx="16" cy="16" r="12.35" fill="none" stroke="#b4b4b4" stroke-width="1.4"/>
   <g stroke="#4a4a4a" stroke-width="0.32" stroke-linecap="round">
     <line x1="28.150" y1="16.000" x2="3.850" y2="16.000" />
     <line x1="27.917" y1="18.370" x2="4.083" y2="13.630" />
